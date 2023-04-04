@@ -1,4 +1,5 @@
 Welcome to the AirBnb-Clone wiki! This is the Store shape. 
+```
  store = {
   session: {},
   spots: {
